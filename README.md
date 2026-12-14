@@ -1,6 +1,6 @@
 
 <h1 align="center"> Hello, I'm Hieu Nguyen</h1>
-<h3 align="center">🚀 FrontEnd Developer 🚀</h3>
+<h3 align="center">🚀 Software Engineer / AI Agent 🚀</h3>
 
 - 🔭 I’m currently working on MODORO ![https://modoro.vn/]
 - 🌱 Languages I have used : Angular, Flutter, NEXT
